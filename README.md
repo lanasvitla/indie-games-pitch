@@ -1,2 +1,2 @@
-# venture-games-pitch
-Venture Games: password-protected one-pagers (encrypted)
+# indie-games-pitch
+Indie Games: password-protected one-pagers (encrypted)
